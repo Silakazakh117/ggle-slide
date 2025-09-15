@@ -1,0 +1,80 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 160px;
+    
+}
+.sedan{
+    display: flex;
+    justify-content: center;
+    align-items:first baseline;
+    flex-direction:column;
+    background-color: hsl(31, 77%, 52%);
+    color: white;
+    
+ 
+    
+}
+.SUvs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(4, 123, 123);
+     color: white;
+     text-align: left;
+}
+.Luxury{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(179, 100%, 13%);
+     color:white;
+     text-align: left;
+}
+.btnn{
+    display: flex;
+    border: none;
+    margin-top: 90px;
+    border-radius: 9%;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.btn2{
+    display: flex;
+    border: none;
+    margin-top: 90px;
+    border-radius: 9%;
+
+}
+.btn3{
+    display: flex;
+    border: none;
+    border-radius: 9%;
+    margin-top: 90px;
+    padding: 15px;
+}
+.container{
+    display: flex;
+    width: 900px;
+    height: 500px;
+    justify-content: center;
+    min-height: 500px;
+    
+}
+.cruise{
+    display: flex;
+    text-align: left;
+    
+
+}
+.suv{
+    display: flex;
+    text-align: left;
+    margin-top: 20px;
+}
